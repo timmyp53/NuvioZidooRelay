@@ -1,0 +1,2 @@
+-keep class com.tim.relay.** { *; }
+-keepattributes SourceFile,LineNumberTable
