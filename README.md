@@ -147,6 +147,7 @@ This project is not affiliated with NuvioTV, Zidoo, IntroDB, or Anime Skip.
 
 
 
-No license has been chosen yet.
+Copyright 2026 timmyp53. Released under the [MIT License](LICENSE). You're free to use, copy, modify, and fork this project.
+
 
 
