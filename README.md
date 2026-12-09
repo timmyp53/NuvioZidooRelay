@@ -61,9 +61,9 @@ Also included:
 
 ## ⬇️ Download
 
-**[Download the latest APK](https://github.com/timmyp53/NuvioIntroRelay/releases/latest/download/NuvioZidooRelay.apk)** (v0.3.0)
+**[Download the latest APK](https://github.com/timmyp53/NuvioZidooRelay/releases/latest/download/NuvioZidooRelay.apk)** (v0.3.0)
 
-Install instructions and all releases: [download page](https://timmyp53.github.io/NuvioIntroRelay/download.html) · [releases](https://github.com/timmyp53/NuvioIntroRelay/releases)
+Install instructions and all releases: [download page](https://timmyp53.github.io/NuvioZidooRelay/download.html) · [releases](https://github.com/timmyp53/NuvioZidooRelay/releases)
 
 ## 📋 Requirements
 
@@ -148,6 +148,7 @@ This project is not affiliated with NuvioTV, Zidoo, IntroDB, or Anime Skip.
 
 
 Copyright 2026 timmyp53. Released under the [MIT License](LICENSE). You're free to use, copy, modify, and fork this project.
+
 
 
 
